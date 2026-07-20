@@ -12,11 +12,11 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "core"
-  "expect_test_helpers_core"
-  "ppx_fuelproof"
-  "ppx_jane"
-  "dune"                     {>= "3.17.0"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "expect_test_helpers_core" {>= "v0.18~" & < "v0.19~"}
+  "ppx_fuelproof" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
 ]
 available: arch != "x86_32"
 synopsis: "Drop-in replacement for [Memo] in a multi-domain setting"
